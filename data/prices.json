@@ -1,5 +1,5 @@
 {
- "updated": 1796547724048,
+ "updated": 1796551372423,
  "health_alerted": true,
  "products": {
   "b1": {
@@ -464,7 +464,7 @@
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": "HTTP 405"
   },
   "j2": {
    "ok": false,
@@ -574,7 +574,7 @@
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": "HTTP 405"
   },
   "j3": {
    "ok": false,
@@ -1684,7 +1684,7 @@
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": "HTTP 405"
   },
   "n5": {
    "ok": false,
