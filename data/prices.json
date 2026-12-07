@@ -1,5 +1,5 @@
 {
- "updated": 1796633723551,
+ "updated": 1796639326577,
  "health_alerted": true,
  "products": {
   "b1": {
@@ -365,7 +365,7 @@
    "ok": true,
    "price": 159990,
    "was": null,
-   "last_ok": 1796633493564,
+   "last_ok": 1796639095919,
    "history": [
     [
      1795053600000,
@@ -490,7 +490,7 @@
    "ok": true,
    "price": 179990,
    "was": null,
-   "last_ok": 1796633497759,
+   "last_ok": 1796639099358,
    "history": [
     [
      1795072894255,
@@ -1655,7 +1655,7 @@
    "ok": true,
    "price": 629990,
    "was": null,
-   "last_ok": 1796633703188,
+   "last_ok": 1796639304625,
    "history": [
     [
      1795073101571,
