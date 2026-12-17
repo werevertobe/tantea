@@ -1,5 +1,5 @@
 {
- "updated": 1797547500469,
+ "updated": 1797550955487,
  "health_alerted": true,
  "products": {
   "b1": {
@@ -1436,10 +1436,10 @@
    "error": "HTTP 403"
   },
   "s4": {
-   "ok": false,
-   "price": 144990,
-   "was": 166842,
-   "last_ok": 1797421995203,
+   "ok": true,
+   "price": 44990,
+   "was": 161990,
+   "last_ok": 1797550787941,
    "history": [
     [
      1795065155720,
@@ -1610,10 +1610,22 @@
      1797421995203,
      144990,
      166842
+    ],
+    [
+     1797550787941,
+     44990,
+     161990
     ]
    ],
-   "alert": null,
-   "error": "no encontré el precio en la página"
+   "alert": {
+    "price": 44990,
+    "reasons": [
+     "72% bajo su precio normal ($161.990)",
+     "69% bajo su precio típico de 14 días ($146.490)"
+    ],
+    "t": 1797550787941
+   },
+   "error": null
   },
   "s5": {
    "ok": false,
