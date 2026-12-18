@@ -1,5 +1,5 @@
 {
- "updated": 1797550955487,
+ "updated": 1797555849729,
  "health_alerted": true,
  "products": {
   "b1": {
@@ -1436,7 +1436,7 @@
    "error": "HTTP 403"
   },
   "s4": {
-   "ok": true,
+   "ok": false,
    "price": 44990,
    "was": 161990,
    "last_ok": 1797550787941,
@@ -1625,7 +1625,7 @@
     ],
     "t": 1797550787941
    },
-   "error": null
+   "error": "no encontré el precio en la página"
   },
   "s5": {
    "ok": false,
