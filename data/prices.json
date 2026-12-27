@@ -1,5 +1,5 @@
 {
- "updated": 1798335096712,
+ "updated": 1798361265197,
  "health_alerted": true,
  "products": {
   "b1": {
@@ -163,10 +163,10 @@
    "error": "HTTP 403"
   },
   "b2": {
-   "ok": false,
-   "price": 652990,
-   "was": 881990,
-   "last_ok": 1798321341235,
+   "ok": true,
+   "price": 655990,
+   "was": 885990,
+   "last_ok": 1798360986728,
    "history": [
     [
      1795053600000,
@@ -347,10 +347,15 @@
      1798308039639,
      652990,
      881990
+    ],
+    [
+     1798360986728,
+     655990,
+     885990
     ]
    ],
    "alert": null,
-   "error": "no encontré el precio en la página"
+   "error": null
   },
   "b3": {
    "ok": false,
@@ -517,10 +522,10 @@
    "error": "HTTP 403"
   },
   "j1": {
-   "ok": false,
+   "ok": true,
    "price": 159990,
    "was": null,
-   "last_ok": 1798205739516,
+   "last_ok": 1798361027693,
    "history": [
     [
      1795053600000,
@@ -701,16 +706,21 @@
      1798205739516,
      159990,
      null
+    ],
+    [
+     1798361027693,
+     159990,
+     null
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": null
   },
   "j2": {
-   "ok": false,
+   "ok": true,
    "price": 179990,
    "was": null,
-   "last_ok": 1798205743667,
+   "last_ok": 1798361031695,
    "history": [
     [
      1795072894255,
@@ -886,16 +896,21 @@
      1798205743667,
      179990,
      null
+    ],
+    [
+     1798361031695,
+     179990,
+     null
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": null
   },
   "j3": {
-   "ok": false,
+   "ok": true,
    "price": 139990,
    "was": null,
-   "last_ok": 1798321417264,
+   "last_ok": 1798361037501,
    "history": [
     [
      1796443849928,
@@ -926,10 +941,15 @@
      1798308116870,
      139990,
      null
+    ],
+    [
+     1798361037501,
+     139990,
+     null
     ]
    ],
    "alert": null,
-   "error": "no encontré el precio en la página"
+   "error": null
   },
   "j4": {
    "ok": false,
@@ -1586,10 +1606,10 @@
    "error": "HTTP 403"
   },
   "s4": {
-   "ok": false,
+   "ok": true,
    "price": 167990,
    "was": 202052,
-   "last_ok": 1798321495578,
+   "last_ok": 1798361114333,
    "history": [
     [
      1795065155720,
@@ -1780,10 +1800,15 @@
      1798289690614,
      167990,
      202052
+    ],
+    [
+     1798361114333,
+     167990,
+     202052
     ]
    ],
    "alert": null,
-   "error": "no encontré el precio en la página"
+   "error": null
   },
   "s5": {
    "ok": false,
@@ -2579,10 +2604,10 @@
    "error": "HTTP 403"
   },
   "n4": {
-   "ok": false,
+   "ok": true,
    "price": 629990,
    "was": null,
-   "last_ok": 1798205829513,
+   "last_ok": 1798361244918,
    "history": [
     [
      1795073101571,
@@ -2758,10 +2783,15 @@
      1798205829513,
      629990,
      null
+    ],
+    [
+     1798361244918,
+     629990,
+     null
     ]
    ],
    "alert": null,
-   "error": "HTTP 403"
+   "error": null
   },
   "n5": {
    "ok": false,
